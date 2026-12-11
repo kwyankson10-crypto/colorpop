@@ -1,5 +1,9 @@
 # ColorPop — colour palettes
 
+<img src="docs/flyer.png" alt="colorpop flyer" width="420">
+
+**[Download the Android APK](https://github.com/kwyankson10-crypto/colorpop/releases/latest)**
+
 Playful pink palette generator.
 
 ## Features
